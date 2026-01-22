@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jilsa's Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Menu -->
+    <nav>
+    <button class="dark-btn" onclick="toggleDarkMode()">🌙</button>
+
+        <h2 class="logo">Jilsa</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#hobbies">Hobbies</a></li>
+            <li><a href="#game">Game</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <img src="./profile.jpg" alt="Jilsa Profile Photo">
+        <h1>Hello, I'm Jilsa 👋</h1>
+        <p>A beginner web developer learning new things every day</p>
+        <button onclick="sayHello()">Say Hello</button>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="card">
+        <h2>About Me</h2>
+        <p>
+            My name is Jilsa. I love learning new things, listening to music,
+            and playing simple games. I am currently learning HTML, CSS, and JavaScript.
+        </p>
+    </section>
+
+    <!-- Hobbies Section -->
+    <section id="hobbies" class="card">
+        <h2>My Hobbies</h2>
+        <ul class="hobby-list">
+            <li>📘 Learning new things</li>
+            <li>🎵 Listening to music</li>
+            <li>🎮 Playing simple games</li>
+        </ul>
+    </section>
+
+    <!-- Game Section -->
+   <section id="game" class="card">
+    <h2>Guess the Number 🎯</h2>
+    <p>Guess a number between 1 and 10</p>
+
+    <input type="number" id="guess" placeholder="Enter number">
+    <button onclick="checkGuess()">Guess</button>
+
+    <p id="gameResult"></p>
+</section>
+    </section>
+
+    <footer>
+        <p>© 2026 Jilsa | My First Website</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
